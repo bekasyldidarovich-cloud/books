@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIBRIS | Book Finder</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">LIBRIS<span>.</span></div>
+        <div class="nav-links">
+            <button id="show-search" class="active">Discover</button>
+            <button id="show-favs">Library <span id="fav-count">0</span></button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section id="search-page">
+            <header class="hero">
+                <h1>Explore the world <br>through pages.</h1>
+                <form id="search-form">
+                    <div class="search-box">
+                        <input type="text" id="search-input" placeholder="Title, author, or genre..." required>
+                        <button type="submit">Search</button>
+                    </div>
+                </form>
+            </header>
+            <div id="search-results" class="book-grid"></div>
+        </section>
+
+        <section id="favorites-page" class="hidden">
+            <h2 class="section-title">Your Collection</h2>
+            <div id="favorites-results" class="book-grid"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
